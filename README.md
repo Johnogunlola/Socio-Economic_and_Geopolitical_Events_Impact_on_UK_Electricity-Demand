@@ -56,7 +56,8 @@ DOI: [10.5281/zenodo.22892145](https://doi.org/10.5281/zenodo.22892145) · *Inte
 
 **Tech stack.** Python, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn for the analysis; LightGBM, XGBoost, scikit-learn and SHAP for the modelling described in the paper.
 
-![UK electricity demand 2009–2024](images/EDA_Fig1_TimeSeries_Overview.png)
+<img width="1587" height="1187" alt="image" src="https://github.com/user-attachments/assets/37eb9497-bdf4-4147-9a12-2af8884512ea" />
+
 *Hourly demand (top) and monthly average demand (bottom), 2009–2024, with the Brexit referendum, the first COVID-19 lockdown and the start of the Ukraine war marked.*
 
 ---
