@@ -215,7 +215,8 @@ The COVID and Ukraine figures are **raw before/after averages**; see the notes b
 
 *Average demand by hour of day (morning and evening peaks) and by day of week (weekday versus weekend).*
 
-<img width="1088" height="1608" alt="Energy vs Temp" src="https://github.com/user-attachments/assets/0aea40d4-8e91-411e-8a8b-7b927b8d4262" />
+<img width="1587" height="587" alt="image" src="https://github.com/user-attachments/assets/81ec3419-56cf-422c-8735-72f31cd4b10e" />
+
 
 <img width="1587" height="1187" alt="image" src="https://github.com/user-attachments/assets/0531ed5c-bda1-49e0-8979-d192d790d4ff" />
 
@@ -226,7 +227,8 @@ The COVID and Ukraine figures are **raw before/after averages**; see the notes b
 
 *Demand through 2019–2022 with the lockdown period shaded, and demand distributions before, during and after lockdown.*
 
-<img width="650" height="240" alt="Ukraine War" src="https://github.com/user-attachments/assets/860be168-040d-4c0b-a303-0ed8970477fd" />
+<img width="1587" height="587" alt="image" src="https://github.com/user-attachments/assets/b8e05455-3bb7-4ad1-9d29-9377079750a5" />
+
 
 *Monthly average demand from 2021 to mid-2024, with the start of the war and the energy-price-crisis window marked.*
 
@@ -253,7 +255,7 @@ The COVID and Ukraine figures are **raw before/after averages**; see the notes b
 
 The study offers an **event-sensitive forecasting framework** that combines heterogeneous national datasets, shows that **explainable machine learning can represent both the size and the direction of demand drivers**, and supports policymakers and grid operators planning for shocks and the long-term transition. LightGBM gives the most accurate forecasts on the 2022–2024 holdout, and SHAP keeps them interpretable.
 
-**Limitations (stated in the paper).** The data are secondary sources with inconsistent temporal granularity, measurement standards and documentation, despite preprocessing; geopolitical events are coded manually, which is subjective; the models omit electricity prices, grid constraints, fuel costs and real-time behavioural indicators.
+**Limitations.** The data are secondary sources with inconsistent temporal granularity, measurement standards and documentation, despite preprocessing; geopolitical events are coded manually, which is subjective; the models omit electricity prices, grid constraints, fuel costs and real-time behavioural indicators.
 
 **Future work.** Add prices, grid constraints, fuel costs and real-time behavioural indicators to sharpen forecasts and the attribution of event effects.
 
