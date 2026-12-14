@@ -1,4 +1,4 @@
-# Socio-Economic_and_Geopolitical_Events_Impact_on_UK_Electricity-Demand# Evaluating Socio-Economic and Geopolitical Events Impact on UK Electricity Demand using Explainable AI
+# Socio-Economic_and_Geopolitical_Events_Impact_on_UK_Electricity-Demand
 
 ### Event-aware, time-validated demand modelling with LightGBM, XGBoost and Random Forest, explained with SHAP
 
@@ -189,24 +189,24 @@ Temporal variables are the most important predictors, climate variables add furt
 
 ### Exploratory findings
 
-| Finding | Value | Source |
-|---|---|---|
-| Observations | 135,536 hourly rows, 2009-01-08 to 2024-12-05 | Notebook output |
-| Mean / median demand | 28,368 MW / 27,712 MW | Notebook output |
-| Standard deviation / coefficient of variation | 7,093 MW / 25.00% | Notebook output |
-| Minimum / maximum demand | 8,600 MW / 53,149 MW | Notebook output |
-| Evening peak | 18:00, 34,395 MW | Notebook output and paper |
-| Morning peak | 09:00, 31,344 MW | Paper |
-| Overnight low | 04:00, 20,722 MW | Notebook output |
-| Daily swing (peak hour minus low hour) | 13,673 MW (48.2% of mean) | Notebook output |
-| Weekday vs weekend average | 29,413 MW vs 25,748 MW (**−12.5%** at weekends) | Notebook output and paper |
-| Seasonal swing | about ±4,000 MW around trend; December highest, August lowest | Paper |
-| Pre-COVID vs lockdown average | 27,205 MW → 24,658 MW (−2,546 MW, **−9.36%**) | Notebook output |
-| Pre-war vs war and energy crisis | 26,408 MW → 23,667 MW (**−10.4%**) | Paper |
-| Embedded wind (annual mean) | 641.1 MW (2009) → 1,828.0 MW (2024), +185.1% | Notebook output |
-| Embedded solar (annual mean) | 0 MW (2009) → 1,637.0 MW (2024) | Notebook output |
-| Strongest correlations with demand | population −0.434, hour 0.424, dew point −0.396, manufacturing GDP −0.378, total GVA −0.368 | Notebook output |
-| Strongest lag correlations | 1 h: 0.9655 · 168 h: 0.9494 · 24 h: 0.9302 | Notebook output |
+| Finding | Value |
+|---|---|
+| Observations | 135,536 hourly rows, 2009-01-08 to 2024-12-05 | 
+| Mean / median demand | 28,368 MW / 27,712 MW | 
+| Standard deviation / coefficient of variation | 7,093 MW / 25.00% | 
+| Minimum / maximum demand | 8,600 MW / 53,149 MW | 
+| Evening peak | 18:00, 34,395 MW | 
+| Morning peak | 09:00, 31,344 MW | 
+| Overnight low | 04:00, 20,722 MW |
+| Daily swing (peak hour minus low hour) | 13,673 MW (48.2% of mean) | 
+| Weekday vs weekend average | 29,413 MW vs 25,748 MW (**−12.5%** at weekends) | 
+| Seasonal swing | about ±4,000 MW around trend; December highest, August lowest | 
+| Pre-COVID vs lockdown average | 27,205 MW → 24,658 MW (−2,546 MW, **−9.36%**) |
+| Pre-war vs war and energy crisis | 26,408 MW → 23,667 MW (**−10.4%**) |
+| Embedded wind (annual mean) | 641.1 MW (2009) → 1,828.0 MW (2024), +185.1% | 
+| Embedded solar (annual mean) | 0 MW (2009) → 1,637.0 MW (2024) |
+| Strongest correlations with demand | population −0.434, hour 0.424, dew point −0.396, manufacturing GDP −0.378, total GVA −0.368 | 
+| Strongest lag correlations | 1 h: 0.9655 · 168 h: 0.9494 · 24 h: 0.9302 | 
 
 The COVID and Ukraine figures are **raw before/after averages**; see the notes below on how to read them.
 
@@ -216,6 +216,9 @@ The COVID and Ukraine figures are **raw before/after averages**; see the notes b
 *Average demand by hour of day (morning and evening peaks) and by day of week (weekday versus weekend).*
 
 <img width="1088" height="1608" alt="Energy vs Temp" src="https://github.com/user-attachments/assets/0aea40d4-8e91-411e-8a8b-7b927b8d4262" />
+
+<img width="1587" height="1187" alt="image" src="https://github.com/user-attachments/assets/0531ed5c-bda1-49e0-8979-d192d790d4ff" />
+
 
 *Demand against temperature, with a cubic fit and demand averaged over 10 temperature bins. The paper describes the relationship as U-shaped.*
 
